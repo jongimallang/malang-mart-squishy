@@ -2598,6 +2598,7 @@ window.__mart = {
   putOnBoard:putOnBoard, attachClothing:attachClothing, setStep:setStep,
   addToBoard:addToBoard, putInCart:putInCart, selectItem:selectItem, savePhoto:savePhoto,
   refresh:function(){ scanDone(); renderTray(); renderTiles(); updateBadge(); },
+  setState:function(list){ S.items = list || []; S.selUid = null; syncItems(); },
   rectOf:function(uid){ const n = el.items.querySelector('[data-uid="'+uid+'"]') ||
       el.items.querySelector('[data-ci="'+uid+'"]');
       if(!n) return null; const r = n.getBoundingClientRect();
